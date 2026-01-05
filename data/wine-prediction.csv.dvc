@@ -1,0 +1,5 @@
+outs:
+- md5: 52ef0f3506ec8e232e3b35689b13d7ef
+  size: 84199
+  hash: md5
+  path: wine-prediction.csv
